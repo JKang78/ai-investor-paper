@@ -1,4 +1,11 @@
-# AI 자동투자 모의 프로그램
+# ETF allocation research · 미국 ETF 모의투자
+
+Compare four US ETFs against cash using a Python model that includes transaction costs. The default backtest uses synthetic prices and needs no brokerage account. See [model.py](model.py) for the model and [invest.py](invest.py) for the command-line entry point.
+
+> **Workflow safety**  
+> Both GitHub Actions jobs require a private repository. They skip execution on a public repository. The [KIS integration](KIS_SETUP.md) supports real orders. Use the offline backtest below to explore the model.
+
+## 프로그램 개요
 
 매 거래일 미국 ETF 4개(SPY, QQQ, IWM, IEF)의 다음 시가 간 수익률을 학습해 예측합니다. 현재 포지션과 매매 비용을 반영해 ETF 하나를 보유하거나 현금을 유지합니다. Alpaca 전용 모의계좌를 연결하고 프로그램을 켜 두면 그 판단에 따라 시장가 주문을 보냅니다. 초기 투자 대상, 비용, 포지션 크기는 소프트웨어 동작을 보여주기 위한 예시 설정입니다.
 
